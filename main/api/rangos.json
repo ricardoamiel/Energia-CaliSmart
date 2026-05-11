@@ -1,0 +1,130 @@
+{
+  "timestamp": {
+    "tipo": "datetime",
+    "rango": ["2024-01-01T00:00:00", "2024-03-31T23:59:59"]
+  },
+  "id": {
+    "tipo": "int",
+    "rango": [1, 1]
+  },
+  "temperatura_camara_C": {
+    "tipo": "float",
+    "rango": [150.0, 220.0],
+    "unidad": "°C"
+  },
+  "temperatura_escape_C": {
+    "tipo": "float",
+    "rango": [130.0, 200.0],
+    "unidad": "°C"
+  },
+  "temperatura_ambiente": {
+    "tipo": "float",
+    "rango": [15.0, 35.0],
+    "unidad": "°C"
+  },
+  "presion_gas_bar": {
+    "tipo": "float",
+    "rango": [2.0, 3.0],
+    "unidad": "bar"
+  },
+  "presion_aire_combustion_bar": {
+    "tipo": "float",
+    "rango": [0.9, 1.3],
+    "unidad": "bar"
+  },
+  "flujo_aire_combustion_m3_h": {
+    "tipo": "float",
+    "rango": [1500.0, 6000.0],
+    "unidad": "m3/h"
+  },
+  "produccion_kg": {
+    "tipo": "float",
+    "rango": [50.0, 350.0],
+    "unidad": "kg/h"
+  },
+  "humedad_producto_pct": {
+    "tipo": "float",
+    "rango": [4.0, 8.0],
+    "unidad": "%"
+  },
+  "caudal_gas_nm3_h": {
+    "tipo": "float",
+    "rango": [300.0, 1200.0],
+    "unidad": "Nm3/h"
+  },
+  "consumo_energetico_kWh": {
+    "tipo": "float",
+    "rango": [3000.0, 13000.0],
+    "unidad": "kWh"
+  },
+  "energia_util_kWh": {
+    "tipo": "float",
+    "rango": [2500.0, 10000.0],
+    "unidad": "kWh"
+  },
+  "produccion_activa": {
+    "tipo": "bool",
+    "rango": [false, true]
+  },
+  "dias_despues_ultimo_mantenimiento": {
+    "tipo": "int",
+    "rango": [0, 60],
+    "descripcion": "Días desde la última intervención de mantenimiento"
+  },
+  "tipo_del_ultimo_mantenimiento": {
+    "tipo": "string",
+    "categorias": [
+      "Cambio de quemadores",
+      "Calibración sensores",
+      "Limpieza cámara",
+      "Revisión general"
+    ]
+  },
+  "observaciones_ultimo_mantenimiento": {
+    "tipo": "string",
+    "ejemplos": [
+      "Ajuste PID temperatura",
+      "Reemplazo sensor de presión",
+      "Revisión de válvulas",
+      "Mejora eficiencia térmica"
+    ]
+  },
+  "dias_despues_ultima_operacion": {
+    "tipo": "int",
+    "rango": [0, 30]
+  },
+  "tipo_evento_ultima_operacion": {
+    "tipo": "string",
+    "categorias": [
+      "Prueba de carga nominal",
+      "Operación continua",
+      "Arranque en frío",
+      "Parada programada"
+    ]
+  },
+  "duracion_ultima_operacion": {
+    "tipo": "float",
+    "rango": [1.0, 48.0],
+    "unidad": "horas"
+  },
+  "dias_despues_ultima_actualizacion": {
+    "tipo": "int",
+    "rango": [0, 30]
+  },
+  "nombre_maquina": {
+    "tipo": "string",
+    "valor": "Horno Rotativo ALICORP HR-2200"
+  },
+  "fabricante": {
+    "tipo": "string",
+    "valor": "ALICORP"
+  },
+  "ubicacion_planta": {
+    "tipo": "string",
+    "categorias": [ 
+      "Planta Callao (Simulada)",
+      "Planta Sur",
+      "Planta Norte"
+    ]
+  }
+}

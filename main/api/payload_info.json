@@ -1,0 +1,38 @@
+{
+    "input": {
+        "id":   1,
+        "timestamp":    "2024-01-01 00:00:00",
+        "tipo_del_ultimo_mantenimiento":    "Calibración sensores",
+        "ubicacion_planta":   "Planta Callao (Simulada)",
+        "observaciones_ultimo_mantenimiento":   "Ajuste PID temperatura; mejora eficiencia térmica",
+        "tipo_evento_ultima_operacion":   "Prueba de carga nominal",
+        "nombre_maquina":   "Horno Rotativo ALICORP HR-2200",
+        "estado_mantenimiento":   "En observación",
+        "tipo_proceso": "algo",
+        "modelo":   "HR-2200",
+        "fabricante":   "ALICORP",
+        "temperatura_camara_C":   61.32,
+        "temperatura_escape_C":   50.89,
+        "temperatura_ambiente":   24.65,
+        "presion_gas_bar":    2.417,
+        "presion_aire_combustion_bar":    1.096,
+        "flujo_aire_combustion_m3_h":   1827.94,
+        "produccion_kg":    88.69,
+        "humedad_producto_pct":   6.46,
+        "caudal_gas_nm3_h":   357.6,
+        "consumo_energetico_kWh":   3862.03,
+        "energia_util_kWh":   2861.78,
+        "dias_despues_ultima_operacion":    30,
+        "dias_despues_ultimo_mantenimiento":    0,
+        "duracion_ultima_operacion":    30,
+        "dias_despues_ultima_actualizacion":    30,
+        "anio_fabricacion":   2020,
+        "produccion_activa": false
+    },
+    "output":{
+        "CEG": 123.4,
+        "Ahorro": 56.7,
+        "IE": 0.91,
+        "FIH": 0.5
+        }
+    }
